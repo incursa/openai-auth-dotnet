@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <PackageId>Incursa.OpenAI.Auth</PackageId>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <Description>Portable sessions, localized buttons and local OAuth connections for Sign in with ChatGPT.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Bcl.Cryptography" />
+    <PackageReference Include="Microsoft.IdentityModel.JsonWebTokens" />
+    <EmbeddedResource Include="ButtonCopy.json" />
+  </ItemGroup>
+</Project>

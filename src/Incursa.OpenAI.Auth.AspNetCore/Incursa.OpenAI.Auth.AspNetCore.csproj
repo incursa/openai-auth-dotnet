@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <PackageId>Incursa.OpenAI.Auth.AspNetCore</PackageId>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <Description>ASP.NET Core authentication and endpoints for Sign in with ChatGPT.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+    <ProjectReference Include="../Incursa.OpenAI.Auth/Incursa.OpenAI.Auth.csproj" />
+  </ItemGroup>
+</Project>

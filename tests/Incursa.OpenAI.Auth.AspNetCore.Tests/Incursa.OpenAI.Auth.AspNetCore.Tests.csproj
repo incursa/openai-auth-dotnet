@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFrameworks>net10.0</TargetFrameworks>
+    <OutputType>Exe</OutputType>
+    <IsTestProject>true</IsTestProject>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" />
+    <PackageReference Include="Shouldly" />
+    <PackageReference Include="xunit.v3" />
+    <PackageReference Include="xunit.runner.visualstudio" PrivateAssets="all" />
+    <ProjectReference Include="../../src/Incursa.OpenAI.Auth.AspNetCore/Incursa.OpenAI.Auth.AspNetCore.csproj" />
+    <PackageReference Include="Microsoft.AspNetCore.TestHost" />
+    <Compile Include="../Incursa.OpenAI.Auth.Tests/MockProvider.cs" Link="MockProvider.cs" />
+  </ItemGroup>
+</Project>

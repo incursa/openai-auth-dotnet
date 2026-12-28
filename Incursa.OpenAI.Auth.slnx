@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Incursa.OpenAI.Auth/Incursa.OpenAI.Auth.csproj" />
+    <Project Path="src/Incursa.OpenAI.Auth.AspNetCore/Incursa.OpenAI.Auth.AspNetCore.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Incursa.OpenAI.Auth.Tests/Incursa.OpenAI.Auth.Tests.csproj" />
+    <Project Path="tests/Incursa.OpenAI.Auth.AspNetCore.Tests/Incursa.OpenAI.Auth.AspNetCore.Tests.csproj" />
+  </Folder>
+</Solution>

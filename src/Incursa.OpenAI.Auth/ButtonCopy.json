@@ -1,0 +1,262 @@
+{
+  "am": {
+    "continue": "በChatGPT ይቀጥሉ",
+    "signIn": "በChatGPT ይግቡ"
+  },
+  "ar": {
+    "continue": "المتابعة باستخدام ChatGPT",
+    "signIn": "تسجيل الدخول باستخدام ChatGPT"
+  },
+  "bg": {
+    "continue": "Продължаване с ChatGPT",
+    "signIn": "Вписване с ChatGPT"
+  },
+  "bn": {
+    "continue": "ChatGPT দিয়ে চালিয়ে যান",
+    "signIn": "ChatGPT দিয়ে সাইন ইন করুন"
+  },
+  "bs": {
+    "continue": "Nastavi uz ChatGPT",
+    "signIn": "Prijavi se uz pomoć ChatGPT-a"
+  },
+  "ca": {
+    "continue": "Continua amb ChatGPT",
+    "signIn": "Inicia la sessió amb ChatGPT"
+  },
+  "cs": {
+    "continue": "Pokračovat přes ChatGPT",
+    "signIn": "Přihlásit se přes ChatGPT"
+  },
+  "da": {
+    "continue": "Fortsæt med ChatGPT",
+    "signIn": "Log ind med ChatGPT"
+  },
+  "de": {
+    "continue": "Mit ChatGPT fortfahren",
+    "signIn": "Mit ChatGPT anmelden"
+  },
+  "el": {
+    "continue": "Συνέχεια με το ChatGPT",
+    "signIn": "Σύνδεση με το ChatGPT"
+  },
+  "en": {
+    "continue": "Continue with ChatGPT",
+    "signIn": "Sign in with ChatGPT"
+  },
+  "es-419": {
+    "continue": "Continuar con ChatGPT",
+    "signIn": "Iniciar sesión con ChatGPT"
+  },
+  "es": {
+    "continue": "Continuar con ChatGPT",
+    "signIn": "Iniciar sesión con ChatGPT"
+  },
+  "et": {
+    "continue": "Jätka ChatGPT-ga",
+    "signIn": "Logi sisse ChatGPT-ga"
+  },
+  "fa": {
+    "continue": "ادامه با ChatGPT",
+    "signIn": "ورود با ChatGPT"
+  },
+  "fi": {
+    "continue": "Jatka ChatGPT:llä",
+    "signIn": "Kirjaudu sisään ChatGPT:llä"
+  },
+  "fil": {
+    "continue": "Magpatuloy gamit ang ChatGPT",
+    "signIn": "Mag-sign in gamit ang ChatGPT"
+  },
+  "fr-CA": {
+    "continue": "Continuer avec ChatGPT",
+    "signIn": "Se connecter avec ChatGPT"
+  },
+  "fr": {
+    "continue": "Continuer avec ChatGPT",
+    "signIn": "Se connecter avec ChatGPT"
+  },
+  "gu": {
+    "continue": "ChatGPT સાથે ચાલુ રાખો",
+    "signIn": "ChatGPT દ્વારા સાઇન ઇન કરો"
+  },
+  "hi": {
+    "continue": "ChatGPT के साथ आगे बढ़ें",
+    "signIn": "ChatGPT के साथ साइन इन करें"
+  },
+  "hr": {
+    "continue": "Nastavite uz ChatGPT",
+    "signIn": "Prijavite se uz ChatGPT"
+  },
+  "hu": {
+    "continue": "Folytatás a ChatGPT használatával",
+    "signIn": "Bejelentkezés a ChatGPT-vel"
+  },
+  "hy": {
+    "continue": "Շարունակել ChatGPT-ով",
+    "signIn": "Մուտք գործել ChatGPT-ով"
+  },
+  "id": {
+    "continue": "Lanjutkan ChatGPT",
+    "signIn": "Masuk dengan ChatGPT"
+  },
+  "is": {
+    "continue": "Halda áfram með ChatGPT",
+    "signIn": "Skráðu þig inn með ChatGPT"
+  },
+  "it": {
+    "continue": "Continua con ChatGPT",
+    "signIn": "Accedi con ChatGPT"
+  },
+  "ja-JP": {
+    "continue": "ChatGPT で続ける",
+    "signIn": "ChatGPT でサインイン"
+  },
+  "ka": {
+    "continue": "ChatGPT-თი გაგრძელება",
+    "signIn": "ChatGPT-თი შესვლა"
+  },
+  "kk": {
+    "continue": "ChatGPT арқылы жалғастыру",
+    "signIn": "ChatGPT арқылы кіру"
+  },
+  "kn": {
+    "continue": "ChatGPT ಮೂಲಕ ಮುಂದುವರಿಸಿ",
+    "signIn": "ChatGPT ಖಾತೆ ಬಳಸಿಕೊಂಡು ಸೈನ್ ಇನ್ ಮಾಡಿ"
+  },
+  "ko": {
+    "continue": "ChatGPT로 계속",
+    "signIn": "ChatGPT로 로그인"
+  },
+  "lt": {
+    "continue": "Tęsti su „ChatGPT“",
+    "signIn": "Prisijungti su „ChatGPT“"
+  },
+  "lv": {
+    "continue": "Turpināt ar ChatGPT",
+    "signIn": "Pierakstīties ar ChatGPT"
+  },
+  "mk": {
+    "continue": "Продолжи со ChatGPT",
+    "signIn": "Најави се со ChatGPT"
+  },
+  "ml": {
+    "continue": "ChatGPT ഉപയോഗിച്ച് തുടരുക",
+    "signIn": "ChatGPT ഉപയോഗിച്ച് സൈൻ ഇൻ ചെയ്യുക"
+  },
+  "mn": {
+    "continue": "ChatGPT-ээр үргэлжлүүлэх",
+    "signIn": "ChatGPT-ээр нэвтрэх"
+  },
+  "mr": {
+    "continue": "ChatGPT सह पुढे सुरू ठेवा",
+    "signIn": "ChatGPT सह साइन इन करा"
+  },
+  "ms": {
+    "continue": "Teruskan dengan ChatGPT",
+    "signIn": "Daftar masuk dengan ChatGPT"
+  },
+  "my": {
+    "continue": "ChatGPT ဖြင့် ဆက်လုပ်ရန်",
+    "signIn": "ChatGPT ဖြင့် အကောင့်ဝင်ရန်"
+  },
+  "nb": {
+    "continue": "Fortsett med ChatGPT",
+    "signIn": "Logg inn med ChatGPT"
+  },
+  "nl": {
+    "continue": "Ga verder met ChatGPT",
+    "signIn": "Aanmelden met ChatGPT"
+  },
+  "pa": {
+    "continue": "ChatGPT ਨਾਲ ਜਾਰੀ ਰੱਖੋ",
+    "signIn": "ChatGPT ਨਾਲ ਸਾਈਨ ਇਨ ਕਰੋ"
+  },
+  "pl": {
+    "continue": "Kontynuuj za pomocą ChatGPT",
+    "signIn": "Zaloguj się za pomocą ChatGPT"
+  },
+  "pt-PT": {
+    "continue": "Continuar com o ChatGPT",
+    "signIn": "Iniciar sessão com o ChatGPT"
+  },
+  "pt": {
+    "continue": "Continuar com o ChatGPT",
+    "signIn": "Entrar com o ChatGPT"
+  },
+  "ro": {
+    "continue": "Continuă cu ChatGPT",
+    "signIn": "Conectează-te cu ChatGPT"
+  },
+  "ru": {
+    "continue": "Продолжить через ChatGPT",
+    "signIn": "Войти через ChatGPT"
+  },
+  "sk": {
+    "continue": "Pokračovať cez ChatGPT",
+    "signIn": "Prihlásiť sa cez ChatGPT"
+  },
+  "sl": {
+    "continue": "Nadaljuj s ChatGPT-jem",
+    "signIn": "Vpis s ChatGPT-jem"
+  },
+  "so": {
+    "continue": "Ku sii wad ChatGPT",
+    "signIn": "Ku soo gal ChatGPT"
+  },
+  "sq": {
+    "continue": "Vazhdo me ChatGPT",
+    "signIn": "Hyr me ChatGPT"
+  },
+  "sr": {
+    "continue": "Настави користећи ChatGPT",
+    "signIn": "Пријави се користећи ChatGPT"
+  },
+  "sv": {
+    "continue": "Fortsätt med ChatGPT",
+    "signIn": "Logga in med ChatGPT"
+  },
+  "sw": {
+    "continue": "Endelea kwa kutumia ChatGPT",
+    "signIn": "Ingia kwa kutumia ChatGPT"
+  },
+  "ta": {
+    "continue": "ChatGPT-ஐப் பயன்படுத்தித் தொடர்க",
+    "signIn": "ChatGPT-ஐப் பயன்படுத்தி உள்நுழைக"
+  },
+  "te": {
+    "continue": "ChatGPTతో కొనసాగించండి",
+    "signIn": "ChatGPTతో సైన్ ఇన్ చేయండి"
+  },
+  "th": {
+    "continue": "ดำเนินการต่อด้วย ChatGPT",
+    "signIn": "ลงชื่อเข้าใช้ด้วย ChatGPT"
+  },
+  "tr": {
+    "continue": "ChatGPT ile devam et",
+    "signIn": "ChatGPT ile oturum aç"
+  },
+  "uk": {
+    "continue": "Продовжити з ChatGPT",
+    "signIn": "Увійти за допомогою ChatGPT"
+  },
+  "ur": {
+    "continue": "ChatGPT کے ساتھ جاری رکھیں",
+    "signIn": "ChatGPT کے ساتھ سائن ان کریں"
+  },
+  "vi": {
+    "continue": "Tiếp tục với ChatGPT",
+    "signIn": "Đăng nhập bằng ChatGPT"
+  },
+  "zh-HK": {
+    "continue": "使用 ChatGPT 繼續",
+    "signIn": "使用 ChatGPT 登入"
+  },
+  "zh-Hant": {
+    "continue": "使用 ChatGPT 繼續",
+    "signIn": "使用 ChatGPT 登入"
+  },
+  "zh": {
+    "continue": "使用 ChatGPT 继续",
+    "signIn": "使用 ChatGPT 登录"
+  }
+}
