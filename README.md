@@ -107,7 +107,6 @@ The web flow requests identity scopes only. It discards provider tokens after ve
 Use the .NET 10 SDK selected by `global.json`. Both libraries target `net8.0;net10.0`. Tests run on .NET 10 with synthetic credentials, locally signed JWTs and TestServer.
 
 ```bash
-export PATH="/home/box/.dotnet:$PATH"
 dotnet restore Incursa.OpenAI.Auth.slnx
 dotnet build Incursa.OpenAI.Auth.slnx -c Release
 dotnet test Incursa.OpenAI.Auth.slnx -c Release

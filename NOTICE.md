@@ -8,7 +8,7 @@ Incursa adapted the portable contracts, interaction and session behavior, button
 
 [openai/sign-in-with-chatgpt-devkit](https://github.com/openai/sign-in-with-chatgpt-devkit) at `0a36fefeb913055c8c7a1a29b63d82b96b2e841a` on `main`, dated `2026-10-07T09:37:23-07:00`, is a separate behavioral reference. Copyright 2026 OpenAI. The **SIGN-IN WITH CHATGPT DEVKIT NONCOMMERCIAL LICENSE Version 1.0** grants no commercial-use rights. Commercial use of OpenAI's devkit contribution requires a separate written agreement with OpenAI. Incursa independently implemented the .NET protocol and storage layers. This distribution includes no devkit source, binaries, artwork, SVGs or font files. Its Apache license does not relicense the devkit or grant trademark rights.
 
-OpenAI and ChatGPT are names of OpenAI. See the [upstream baseline](docs/upstream-baseline.md) for scope and release checks.
+OpenAI and ChatGPT are names of OpenAI. See the [upstream baseline](https://github.com/incursa/openai-auth-dotnet/blob/main/docs/upstream-baseline.md) for scope and release checks.
 
 ## NuGet dependencies
 
