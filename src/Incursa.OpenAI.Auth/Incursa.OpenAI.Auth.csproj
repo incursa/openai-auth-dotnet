@@ -2,9 +2,11 @@
   <PropertyGroup>
     <PackageId>Incursa.OpenAI.Auth</PackageId>
     <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageTags>openai;chatgpt;authentication;oauth;openid-connect</PackageTags>
     <Description>Portable sessions, localized buttons and local OAuth connections for Sign in with ChatGPT.</Description>
   </PropertyGroup>
   <ItemGroup>
+    <None Include="README.md" Pack="true" PackagePath="/" />
     <PackageReference Include="Microsoft.Bcl.Cryptography" />
     <PackageReference Include="Microsoft.IdentityModel.JsonWebTokens" />
     <EmbeddedResource Include="ButtonCopy.json" />
